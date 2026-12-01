@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رُحيم رضا عزب الحلبي | معلم حاسب ومطور مواقع تعليمية</title>
+<meta name="description" content="الموقع الشخصي لرُحيم الحلبي: طالب معلم حاسب ومطور مواقع تعليمية - مشاريع بايتقان وأورورا أكاديمي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0f0c;
+  --bg2:#101712;
+  --card:#141d17;
+  --green:#2ecc71;
+  --green-dark:#1e9e57;
+  --gold:#d4af37;
+  --text:#e8f0ea;
+  --muted:#9db3a5;
+  --border:#223328;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+a{color:var(--green);text-decoration:none}
+a:hover{color:var(--gold)}
+.container{max-width:1000px;margin:0 auto;padding:0 20px}
+
+/* Nav */
+nav{position:sticky;top:0;background:rgba(11,15,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);z-index:10}
+nav .container{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px}
+nav .logo{font-weight:900;font-size:1.2rem;color:var(--gold)}
+nav ul{display:flex;gap:22px;list-style:none}
+nav ul a{color:var(--text);font-weight:600;font-size:.95rem}
+nav ul a:hover{color:var(--green)}
+
+/* Hero */
+header{padding:90px 0 70px;text-align:center;background:radial-gradient(ellipse at top,#122019 0%,var(--bg) 65%)}
+header .badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:4px 18px;font-size:.85rem;font-weight:600;margin-bottom:22px}
+header h1{font-size:2.6rem;font-weight:900;margin-bottom:6px}
+header h1 span{color:var(--green)}
+header .en{color:var(--muted);font-size:1.05rem;letter-spacing:1px;margin-bottom:18px}
+header .tag{font-size:1.25rem;color:var(--gold);font-weight:700;margin-bottom:26px}
+header p.intro{max-width:640px;margin:0 auto 34px;color:var(--muted);font-size:1.05rem}
+.btn{display:inline-block;padding:12px 30px;border-radius:10px;font-weight:700;transition:.2s}
+.btn-green{background:var(--green);color:#06130b}
+.btn-green:hover{background:var(--green-dark);color:#06130b}
+.btn-outline{border:2px solid var(--gold);color:var(--gold);margin-inline-start:12px}
+.btn-outline:hover{background:var(--gold);color:#141003}
+
+/* Sections */
+section{padding:64px 0}
+section h2{font-size:1.8rem;font-weight:900;margin-bottom:8px}
+section h2::after{content:"";display:block;width:60px;height:4px;background:var(--green);border-radius:2px;margin-top:8px}
+section .sub{color:var(--muted);margin-bottom:36px}
+
+/* Project cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;transition:.2s}
+.card:hover{border-color:var(--green);transform:translateY(-4px)}
+.card h3{color:var(--gold);font-size:1.3rem;margin-bottom:4px}
+.card .en-title{color:var(--muted);font-size:.85rem;letter-spacing:1px;margin-bottom:14px}
+.card p{color:var(--muted);font-size:.98rem;margin-bottom:14px}
+.card ul{list-style:none;margin-bottom:18px}
+.card ul li{padding:4px 0;color:var(--text);font-size:.95rem}
+.card ul li::before{content:"◆ ";color:var(--green)}
+.card .link{font-weight:700}
+
+/* Skills */
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skill{background:var(--bg2);border:1px solid var(--border);border-radius:999px;padding:8px 22px;font-weight:600}
+.skill:hover{border-color:var(--gold);color:var(--gold)}
+
+/* Education */
+.edu{background:var(--card);border:1px solid var(--border);border-right:4px solid var(--green);border-radius:12px;padding:24px 28px}
+.edu h3{color:var(--gold);font-size:1.15rem;margin-bottom:4px}
+.edu p{color:var(--muted)}
+
+/* Contact */
+.contact{text-align:center}
+.contact p{color:var(--muted);margin-bottom:24px}
+.contact .methods{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.contact .method{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 28px;font-weight:700}
+.contact .method:hover{border-color:var(--green)}
+.contact .method span{display:block;font-size:.8rem;color:var(--muted);font-weight:400}
+
+footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color:var(--muted);font-size:.9rem}
+footer span{color:var(--gold)}
+
+@media(max-width:600px){
+  header h1{font-size:1.9rem}
+  nav ul{gap:14px}
+  .btn-outline{margin-inline-start:0;margin-top:12px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">رُحيم الحلبي</div>
+    <ul>
+      <li><a href="#about">نبذة</a></li>
+      <li><a href="#projects">المشاريع</a></li>
+      <li><a href="#skills">المهارات</a></li>
+      <li><a href="#education">التعليم</a></li>
+      <li><a href="#contact">تواصل</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <div class="badge">متاح للفرص التعليمية والمشاريع</div>
+    <h1>رُحيم رضا عزب <span>الحلبي</span></h1>
+    <div class="en" dir="ltr">Rohiem Reda Elhalaby</div>
+    <div class="tag">طالب معلم حاسب · مطور مواقع تعليمية</div>
+    <p class="intro">طالب في قسم معلم الحاسب، ببني منصات تعليمية تفاعلية بتعلّم البرمجة بالعربي بطريقة بسيطة: دروس قصيرة، كويزات، وشهادات إتمام.</p>
+    <a class="btn btn-green" href="#projects">شوف مشاريعي</a>
+    <a class="btn btn-outline" href="#contact">تواصل معايا</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <h2>نبذة عني</h2>
+    <p class="sub">من أنا وبعمل إيه</p>
+    <p>أنا رُحيم، طالب في الفرقة الأولى بكلية التربية النوعية بأشمون، قسم معلم الحاسب. شغال على تبسيط تعليم البرمجة للعربي من خلال مواقع تعليمية ببنيها بنفسي، من الفكرة والمحتوى لحد التصميم والنشر. هدفي إن أي حد يقدر يبدأ يتعلم برمجة من الصفر بخطوات واضحة وتفاعلية.</p>
+  </div>
+</section>
+
+<section id="projects" style="background:var(--bg2)">
+  <div class="container">
+    <h2>مشاريعي</h2>
+    <p class="sub">منصات تعليمية بنيتها وأديرها</p>
+    <div class="cards">
+
+      <div class="card">
+        <h3>بايتقان</h3>
+        <div class="en-title" dir="ltr">BYTQAN</div>
+        <p>موقع تفاعلي لتعلم لغة بايثون من الصفر، بالعربي وبأسلوب عملي.</p>
+        <ul>
+          <li>42 درس مرتبين من الأساسيات للمستوى المتقدم</li>
+          <li>كويز تفاعلي بعد كل درس وشاشة نجاح</li>
+          <li>شهادة إتمام باسم المتعلم</li>
+          <li>حفظ التقدم بحساب Google</li>
+        </ul>
+        <a class="link" href="https://sites.google.com/view/bytqan" target="_blank" rel="noopener">زور الموقع ←</a>
+      </div>
+
+      <div class="card">
+        <h3>أورورا أكاديمي</h3>
+        <div class="en-title" dir="ltr">AURORA ACADEMY</div>
+        <p>أكاديمية كورسات برمجة للمبتدئين، بتجمع مسارات تعلم في مكان واحد.</p>
+        <ul>
+          <li>كورس HTML & CSS للمبتدئين</li>
+          <li>كورس Java للمبتدئين</li>
+          <li>كورس Python للمبتدئين</li>
+          <li>محتوى عربي منظم خطوة بخطوة</li>
+        </ul>
+        <a class="link" href="https://sites.google.com/view/aurora-3cademy" target="_blank" rel="noopener">زور الموقع ←</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <h2>المهارات</h2>
+    <p class="sub">تقنيات ومجالات بشتغل بيها</p>
+    <div class="skills" dir="ltr">
+      <div class="skill">Python</div>
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">Java</div>
+      <div class="skill">Google Sites</div>
+    </div>
+    <div class="skills" style="margin-top:12px">
+      <div class="skill">تصميم مواقع تعليمية</div>
+      <div class="skill">إعداد محتوى تعليمي بالعربي</div>
+      <div class="skill">تبسيط المفاهيم التقنية</div>
+    </div>
+  </div>
+</section>
+
+<section id="education" style="background:var(--bg2)">
+  <div class="container">
+    <h2>التعليم</h2>
+    <p class="sub">دراستي الحالية</p>
+    <div class="edu">
+      <h3>كلية التربية النوعية بأشمون — قسم معلم الحاسب</h3>
+      <p>الفرقة الأولى · 2026 — حتى الآن</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <h2 style="text-align:center">تواصل معايا</h2>
+    <p class="sub" style="text-align:center">عندك فكرة مشروع أو فرصة تعاون؟ ابعتلي</p>
+    <div class="methods" dir="ltr">
+      <a class="method" href="mailto:rohiemreda18@gmail.com">rohiemreda18@gmail.com<span>Email</span></a>
+      <a class="method" href="https://github.com/rohiemreda77" target="_blank" rel="noopener">github.com/rohiemreda77<span>GitHub</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    صُمم وطُور بواسطة <span>رُحيم الحلبي</span> · 2026
+  </div>
+</footer>
+
+</body>
+</html>
